@@ -1,6 +1,6 @@
-# ⚓: **Step-by-Step WordPress Deployment.**
+# ⚓ **Step-by-Step WordPress Deployment.**
 
-## 📍:**Introduction**
+## 📍**Introduction**
 
 This project provides a comprehensive guide to deploying a WordPress website on a server using a web server
 (Apache) and a database (MariaDB). It walks through environment setup, installation of required
@@ -142,7 +142,7 @@ sudo yum install php8.4-mysqlnd.x86_64
 **8. Table automatically added to Database**
 ![Reference Image](/img/last.png)
 
-### 🔴: **Summary**
+### 🔴 **Summary**
 
 This project provides a complete guide to deploying a WordPress website on a Linux server using a web
 server (Apache) and a database (MariaDB). It covers downloading and installing WordPress, configuring file
